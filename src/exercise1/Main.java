@@ -28,7 +28,7 @@ public class Main {
         System.out.println("Parole duplicate: " + paroleDuplicate);
 
         System.out.println("Numero di parole distinte: " + paroleDistinte.size());
-        
+
         System.out.println("Elenco parole distinte: " + paroleDistinte);
 
         scanner.close();
